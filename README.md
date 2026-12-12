@@ -10,15 +10,19 @@
 
 ## 🚀 Featured project
 
-### [playwright-demo](https://github.com/Rahozin-Dmytro/playwright-demo)
-UI + API test automation with **Playwright and TypeScript**.
+### [toolshop-playwright-demo](https://github.com/Rahozin-Dmytro/toolshop-playwright-demo)
+UI + API test automation with **Playwright and TypeScript** for [Toolshop](https://github.com/testsmith-io/practice-software-testing),
+a demo web shop built for testers. The app runs locally in **Docker**.
 
-- UI tests ([saucedemo](https://www.saucedemo.com)) and API tests ([dummyjson](https://dummyjson.com))
-- Page Object Model, custom fixtures, login once via `storageState`
-- `@smoke` / `@regression` tags, HTML and JUnit reports
-- CI with **GitHub Actions** and **Jenkins in Docker**
+- 173 tests: catalog, cart, checkout and payments, sign-in and roles, REST API, read-only database checks
+- Test design in a table: each case has a requirement and is linked to its test by an annotation
+- 67 bugs found by exploratory testing (6 High, 29 Medium); known bugs stay as `test.fixme` with the correct expectation
+- Custom fixtures, Page Objects, setup and cleanup through the API, no fixed waits
+- **GitHub Actions**: lint and typecheck first, tests in 2 shards with their own copy of the app,
+  one HTML report on [GitHub Pages](https://rahozin-dmytro.github.io/toolshop-playwright-demo/)
+- AI layer for **Claude Code**: rules, skills, a reviewer subagent and hooks that block forbidden patterns
 
-[![Playwright Tests](https://github.com/Rahozin-Dmytro/playwright-demo/actions/workflows/playwright.yml/badge.svg)](https://github.com/Rahozin-Dmytro/playwright-demo/actions/workflows/playwright.yml)
+[![Tests](https://github.com/Rahozin-Dmytro/toolshop-playwright-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/Rahozin-Dmytro/toolshop-playwright-demo/actions/workflows/tests.yml)
 
 ## 🛠 Tools
 
@@ -45,6 +49,8 @@ UI + API test automation with **Playwright and TypeScript**.
 
 ## 📚 More work
 
+- [playwright-demo](https://github.com/Rahozin-Dmytro/playwright-demo): my first Playwright + TypeScript suite: UI tests
+  ([saucedemo](https://www.saucedemo.com)), API tests ([dummyjson](https://dummyjson.com)), CI on GitHub Actions and Jenkins in Docker
 - [TestCases](https://github.com/Rahozin-Dmytro/TestCases): manual test cases for the Conduit app
 
 ## 📫 Contact
