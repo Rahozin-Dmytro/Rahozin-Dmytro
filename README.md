@@ -4,11 +4,11 @@
 
 # Hi, I'm Dmytro 👋
 
-**QA Engineer** moving into **test automation**. I test web apps and APIs, and I build automated suites that run in CI.
+**QA Engineer** moving into **test automation**. I test web and mobile apps and APIs, and I build automated suites that run in CI.
 
 📍 Ukraine · Remote (Europe) · 🗣 Ukrainian (native), English (B2)
 
-## 🚀 Featured project
+## 🚀 Featured projects
 
 ### [toolshop-playwright-demo](https://github.com/Rahozin-Dmytro/toolshop-playwright-demo)
 UI + API test automation with **Playwright and TypeScript** for [Toolshop](https://github.com/testsmith-io/practice-software-testing),
@@ -24,11 +24,24 @@ a demo web shop built for testers. The app runs locally in **Docker**.
 
 [![Tests](https://github.com/Rahozin-Dmytro/toolshop-playwright-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/Rahozin-Dmytro/toolshop-playwright-demo/actions/workflows/tests.yml)
 
+### [toolshop-appium-demo](https://github.com/Rahozin-Dmytro/toolshop-appium-demo)
+Mobile UI test automation with **Appium 3, WebdriverIO and TypeScript** for the Toolshop Android app (React Native),
+the mobile version of the same shop.
+
+- 42 tests: sign-in, catalog, search and filters, cart, checkout, invoices and favorites
+- Registry of 19 bugs; 9 of them are kept as `it.skip` tests with the correct expectation
+- Page Objects, users created through the API, a clean app for every test, no fixed waits or retries
+- **GitHub Actions**: 2 shards, each with its own Android emulator,
+  one Allure report on [GitHub Pages](https://rahozin-dmytro.github.io/toolshop-appium-demo/)
+- The same AI layer for **Claude Code**, adapted to mobile tests
+
 ## 🛠 Tools
 
 **Automation**
 
 ![Playwright](https://img.shields.io/badge/-Playwright-000?style=for-the-badge&logo=playwright&logoColor=2EAD33)
+![Appium](https://img.shields.io/badge/-Appium-000?style=for-the-badge&logo=appium&logoColor=EE376D)
+![WebdriverIO](https://img.shields.io/badge/-WebdriverIO-000?style=for-the-badge&logo=webdriverio&logoColor=EA5906)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-000?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?style=for-the-badge&logo=javascript&logoColor=FFFF00)
 
