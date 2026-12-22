@@ -14,9 +14,9 @@
 UI + API test automation with **Playwright and TypeScript** for [Toolshop](https://github.com/testsmith-io/practice-software-testing),
 a demo web shop built for testers. The app runs locally in **Docker**.
 
-- 173 tests: catalog, cart, checkout and payments, sign-in and roles, REST API, read-only database checks
+- 174 tests: catalog, cart, checkout and payments, sign-in and roles, REST API, read-only database checks
 - Test design in a table: each case has a requirement and is linked to its test by an annotation
-- Registry of 66 bugs (6 High, 29 Medium), 62 of them reproduced on the live app; known bugs stay as `test.fixme` with the correct expectation
+- Registry of 67 bugs (6 High, 30 Medium), 63 of them reproduced on the live app; known bugs stay as `test.fixme` with the correct expectation
 - Custom fixtures, Page Objects, setup and cleanup through the API, no fixed waits
 - **GitHub Actions**: lint and typecheck first, tests in 2 shards with their own copy of the app,
   one HTML report on [GitHub Pages](https://rahozin-dmytro.github.io/toolshop-playwright-demo/)
