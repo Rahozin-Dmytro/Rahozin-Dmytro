@@ -31,11 +31,11 @@ the mobile version of the same shop.
 - 42 tests: sign-in, catalog, search and filters, cart, checkout, invoices and favorites
 - Registry of 19 bugs; 9 of them are kept as `it.skip` tests with the correct expectation
 - Page Objects, users created through the API, a clean app for every test, no fixed waits or retries
-- **GitHub Actions**: 2 shards, each with its own Android emulator,
+- **GitHub Actions**: lint, typecheck and secret scan first, then 2 shards, each with its own Android emulator,
   one Allure report on [GitHub Pages](https://rahozin-dmytro.github.io/toolshop-appium-demo/)
 - The same AI layer for **Claude Code**, adapted to mobile tests
 
-[![E2E](https://github.com/Rahozin-Dmytro/toolshop-appium-demo/actions/workflows/e2e.yml/badge.svg)](https://github.com/Rahozin-Dmytro/toolshop-appium-demo/actions/workflows/e2e.yml)
+[![CI](https://github.com/Rahozin-Dmytro/toolshop-appium-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/Rahozin-Dmytro/toolshop-appium-demo/actions/workflows/ci.yml)
 
 ## 🛠 Tools
 
